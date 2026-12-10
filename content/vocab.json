@@ -1,0 +1,778 @@
+[
+ {
+  "id": "v0001",
+  "word": "mitigate",
+  "pos": "verb",
+  "definition": "make less severe or harmful",
+  "example": "Wetlands can mitigate flood damage in coastal towns.",
+  "topic": "environment",
+  "synonyms": [
+   "alleviate",
+   "lessen"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0002",
+  "word": "abundant",
+  "pos": "adj",
+  "definition": "existing in large quantities",
+  "example": "Fossils are abundant in these sedimentary layers.",
+  "topic": "geology",
+  "synonyms": [
+   "plentiful",
+   "ample"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0003",
+  "word": "deplete",
+  "pos": "verb",
+  "definition": "use up the supply of",
+  "example": "Overfishing has depleted cod stocks in the North Atlantic.",
+  "topic": "environment",
+  "synonyms": [
+   "exhaust",
+   "drain"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0004",
+  "word": "hypothesis",
+  "pos": "noun",
+  "definition": "a proposed explanation to be tested",
+  "example": "The team designed an experiment to test the hypothesis.",
+  "topic": "science",
+  "synonyms": [
+   "theory",
+   "proposition"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0005",
+  "word": "empirical",
+  "pos": "adj",
+  "definition": "based on observation or experiment",
+  "example": "The claim lacks empirical support.",
+  "topic": "science",
+  "synonyms": [
+   "observational",
+   "experimental"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0006",
+  "word": "phenomenon",
+  "pos": "noun",
+  "definition": "an observable fact or event",
+  "example": "Bioluminescence is a phenomenon found in many deep-sea species.",
+  "topic": "science",
+  "synonyms": [
+   "occurrence",
+   "event"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0007",
+  "word": "subsequent",
+  "pos": "adj",
+  "definition": "coming after something in time",
+  "example": "Subsequent studies confirmed the original findings.",
+  "topic": "academic",
+  "synonyms": [
+   "later",
+   "following"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0008",
+  "word": "inevitable",
+  "pos": "adj",
+  "definition": "certain to happen",
+  "example": "Erosion of the cliffs is inevitable without intervention.",
+  "topic": "academic",
+  "synonyms": [
+   "unavoidable",
+   "certain"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0009",
+  "word": "predominantly",
+  "pos": "adv",
+  "definition": "mainly; for the most part",
+  "example": "The region is predominantly agricultural.",
+  "topic": "academic",
+  "synonyms": [
+   "mostly",
+   "chiefly"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0010",
+  "word": "facilitate",
+  "pos": "verb",
+  "definition": "make an action or process easier",
+  "example": "Enzymes facilitate chemical reactions in cells.",
+  "topic": "biology",
+  "synonyms": [
+   "enable",
+   "assist"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0011",
+  "word": "adaptation",
+  "pos": "noun",
+  "definition": "a change that helps an organism survive",
+  "example": "Thick fur is an adaptation to cold climates.",
+  "topic": "biology",
+  "synonyms": [
+   "adjustment",
+   "modification"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0012",
+  "word": "predator",
+  "pos": "noun",
+  "definition": "an animal that hunts others",
+  "example": "Wolves are the primary predator of elk in the park.",
+  "topic": "biology",
+  "synonyms": [
+   "hunter"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0013",
+  "word": "symbiotic",
+  "pos": "adj",
+  "definition": "involving mutual benefit between species",
+  "example": "Clownfish have a symbiotic relationship with sea anemones.",
+  "topic": "biology",
+  "synonyms": [
+   "mutualistic"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0014",
+  "word": "dormant",
+  "pos": "adj",
+  "definition": "temporarily inactive",
+  "example": "The volcano has been dormant for centuries.",
+  "topic": "geology",
+  "synonyms": [
+   "inactive",
+   "latent"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0015",
+  "word": "sediment",
+  "pos": "noun",
+  "definition": "material deposited by water, wind or ice",
+  "example": "Rivers carry sediment to the delta.",
+  "topic": "geology",
+  "synonyms": [
+   "deposit",
+   "silt"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0016",
+  "word": "erosion",
+  "pos": "noun",
+  "definition": "gradual wearing away by natural forces",
+  "example": "Wind erosion shaped the desert rock formations.",
+  "topic": "geology",
+  "synonyms": [
+   "wearing",
+   "degradation"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0017",
+  "word": "artifact",
+  "pos": "noun",
+  "definition": "an object made by humans, of historical interest",
+  "example": "Archaeologists recovered pottery artifacts from the site.",
+  "topic": "history",
+  "synonyms": [
+   "relic",
+   "object"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0018",
+  "word": "civilization",
+  "pos": "noun",
+  "definition": "an advanced human society",
+  "example": "The Indus Valley civilization built planned cities.",
+  "topic": "history",
+  "synonyms": [
+   "society",
+   "culture"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0019",
+  "word": "prosperity",
+  "pos": "noun",
+  "definition": "a state of economic success",
+  "example": "Trade routes brought prosperity to coastal cities.",
+  "topic": "history",
+  "synonyms": [
+   "wealth",
+   "affluence"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0020",
+  "word": "decline",
+  "pos": "noun",
+  "definition": "a gradual decrease or deterioration",
+  "example": "The empire's decline lasted several centuries.",
+  "topic": "history",
+  "synonyms": [
+   "decrease",
+   "downturn"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0021",
+  "word": "contemporary",
+  "pos": "adj",
+  "definition": "living or occurring at the same time; modern",
+  "example": "Contemporary accounts describe the famine in detail.",
+  "topic": "history",
+  "synonyms": [
+   "concurrent",
+   "modern"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0022",
+  "word": "indigenous",
+  "pos": "adj",
+  "definition": "originating naturally in a place",
+  "example": "Indigenous plants require less water.",
+  "topic": "anthropology",
+  "synonyms": [
+   "native",
+   "local"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0023",
+  "word": "migrate",
+  "pos": "verb",
+  "definition": "move from one region to another",
+  "example": "Many birds migrate south for the winter.",
+  "topic": "biology",
+  "synonyms": [
+   "relocate",
+   "travel"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0024",
+  "word": "fluctuate",
+  "pos": "verb",
+  "definition": "rise and fall irregularly",
+  "example": "Temperatures fluctuate widely in the desert.",
+  "topic": "science",
+  "synonyms": [
+   "vary",
+   "oscillate"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0025",
+  "word": "correlation",
+  "pos": "noun",
+  "definition": "a mutual relationship between variables",
+  "example": "There is a strong correlation between sleep and memory.",
+  "topic": "science",
+  "synonyms": [
+   "association",
+   "link"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0026",
+  "word": "consequence",
+  "pos": "noun",
+  "definition": "a result or effect",
+  "example": "Habitat loss is a consequence of urban expansion.",
+  "topic": "academic",
+  "synonyms": [
+   "result",
+   "outcome"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0027",
+  "word": "attribute",
+  "pos": "verb",
+  "definition": "regard as caused by",
+  "example": "Scientists attribute the extinction to climate change.",
+  "topic": "academic",
+  "synonyms": [
+   "ascribe",
+   "credit"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0028",
+  "word": "comprise",
+  "pos": "verb",
+  "definition": "consist of; be made up of",
+  "example": "The committee comprises five members.",
+  "topic": "academic",
+  "synonyms": [
+   "consist of",
+   "include"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0029",
+  "word": "substantial",
+  "pos": "adj",
+  "definition": "large in size or importance",
+  "example": "The policy had a substantial impact on emissions.",
+  "topic": "academic",
+  "synonyms": [
+   "considerable",
+   "significant"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0030",
+  "word": "undermine",
+  "pos": "verb",
+  "definition": "weaken gradually",
+  "example": "Misinformation can undermine public trust.",
+  "topic": "social science",
+  "synonyms": [
+   "weaken",
+   "erode"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0031",
+  "word": "advocate",
+  "pos": "verb",
+  "definition": "publicly support",
+  "example": "Some economists advocate a carbon tax.",
+  "topic": "social science",
+  "synonyms": [
+   "support",
+   "champion"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0032",
+  "word": "incentive",
+  "pos": "noun",
+  "definition": "something that motivates action",
+  "example": "Tax incentives encouraged solar adoption.",
+  "topic": "economics",
+  "synonyms": [
+   "motivation",
+   "stimulus"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0033",
+  "word": "scarcity",
+  "pos": "noun",
+  "definition": "a shortage of supply",
+  "example": "Water scarcity affects billions of people.",
+  "topic": "economics",
+  "synonyms": [
+   "shortage",
+   "lack"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0034",
+  "word": "allocate",
+  "pos": "verb",
+  "definition": "distribute for a purpose",
+  "example": "The city allocated funds to public transit.",
+  "topic": "economics",
+  "synonyms": [
+   "assign",
+   "distribute"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0035",
+  "word": "sustainable",
+  "pos": "adj",
+  "definition": "able to continue without depleting resources",
+  "example": "Sustainable farming protects soil health.",
+  "topic": "environment",
+  "synonyms": [
+   "renewable",
+   "viable"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0036",
+  "word": "emission",
+  "pos": "noun",
+  "definition": "substance released into the air",
+  "example": "Vehicle emissions contribute to smog.",
+  "topic": "environment",
+  "synonyms": [
+   "discharge",
+   "release"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0037",
+  "word": "ambiguous",
+  "pos": "adj",
+  "definition": "open to more than one interpretation",
+  "example": "The results were ambiguous and needed further study.",
+  "topic": "academic",
+  "synonyms": [
+   "unclear",
+   "equivocal"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0038",
+  "word": "coherent",
+  "pos": "adj",
+  "definition": "logical and consistent",
+  "example": "A coherent essay links each idea clearly.",
+  "topic": "academic",
+  "synonyms": [
+   "logical",
+   "consistent"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0039",
+  "word": "convey",
+  "pos": "verb",
+  "definition": "communicate or express",
+  "example": "The author conveys a sense of loss.",
+  "topic": "literature",
+  "synonyms": [
+   "express",
+   "communicate"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0040",
+  "word": "perspective",
+  "pos": "noun",
+  "definition": "a particular way of viewing things",
+  "example": "The novel is told from a child's perspective.",
+  "topic": "literature",
+  "synonyms": [
+   "viewpoint",
+   "standpoint"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0041",
+  "word": "notion",
+  "pos": "noun",
+  "definition": "an idea or belief",
+  "example": "The notion that the Earth was flat persisted for centuries.",
+  "topic": "academic",
+  "synonyms": [
+   "idea",
+   "concept"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0042",
+  "word": "plausible",
+  "pos": "adj",
+  "definition": "seeming reasonable or probable",
+  "example": "The explanation is plausible but unproven.",
+  "topic": "academic",
+  "synonyms": [
+   "credible",
+   "believable"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0043",
+  "word": "refute",
+  "pos": "verb",
+  "definition": "prove to be false",
+  "example": "New data refuted the earlier claim.",
+  "topic": "academic",
+  "synonyms": [
+   "disprove",
+   "rebut"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0044",
+  "word": "validate",
+  "pos": "verb",
+  "definition": "confirm the accuracy of",
+  "example": "Replication helps validate scientific results.",
+  "topic": "science",
+  "synonyms": [
+   "confirm",
+   "verify"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0045",
+  "word": "derive",
+  "pos": "verb",
+  "definition": "obtain from a source",
+  "example": "Many medicines are derived from plants.",
+  "topic": "science",
+  "synonyms": [
+   "obtain",
+   "extract"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0046",
+  "word": "synthesize",
+  "pos": "verb",
+  "definition": "combine into a coherent whole; produce chemically",
+  "example": "Plants synthesize sugar through photosynthesis.",
+  "topic": "science",
+  "synonyms": [
+   "combine",
+   "produce"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0047",
+  "word": "precipitation",
+  "pos": "noun",
+  "definition": "rain, snow, sleet or hail",
+  "example": "Annual precipitation here is under 250 mm.",
+  "topic": "climate",
+  "synonyms": [
+   "rainfall"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0048",
+  "word": "arid",
+  "pos": "adj",
+  "definition": "having little rainfall",
+  "example": "Arid regions support specialized plant life.",
+  "topic": "climate",
+  "synonyms": [
+   "dry",
+   "parched"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0049",
+  "word": "fertile",
+  "pos": "adj",
+  "definition": "capable of producing abundant crops",
+  "example": "The river valley has fertile soil.",
+  "topic": "agriculture",
+  "synonyms": [
+   "productive",
+   "rich"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0050",
+  "word": "cultivate",
+  "pos": "verb",
+  "definition": "prepare land and grow crops",
+  "example": "Farmers cultivated rice on terraced hillsides.",
+  "topic": "agriculture",
+  "synonyms": [
+   "farm",
+   "grow"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0051",
+  "word": "irrigation",
+  "pos": "noun",
+  "definition": "supplying water to land for crops",
+  "example": "Ancient irrigation canals still exist in Mesopotamia.",
+  "topic": "agriculture",
+  "synonyms": [
+   "watering"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0052",
+  "word": "innovation",
+  "pos": "noun",
+  "definition": "a new method or idea",
+  "example": "The printing press was a major innovation.",
+  "topic": "technology",
+  "synonyms": [
+   "invention",
+   "advance"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0053",
+  "word": "obsolete",
+  "pos": "adj",
+  "definition": "no longer in use",
+  "example": "Typewriters became obsolete with computers.",
+  "topic": "technology",
+  "synonyms": [
+   "outdated",
+   "outmoded"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0054",
+  "word": "prevalent",
+  "pos": "adj",
+  "definition": "widespread in a particular area or time",
+  "example": "Malaria is prevalent in tropical regions.",
+  "topic": "health",
+  "synonyms": [
+   "widespread",
+   "common"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0055",
+  "word": "susceptible",
+  "pos": "adj",
+  "definition": "likely to be affected",
+  "example": "Young trees are susceptible to frost damage.",
+  "topic": "biology",
+  "synonyms": [
+   "vulnerable",
+   "prone"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0056",
+  "word": "exacerbate",
+  "pos": "verb",
+  "definition": "make a problem worse",
+  "example": "Drought exacerbated the wildfire season.",
+  "topic": "environment",
+  "synonyms": [
+   "worsen",
+   "aggravate"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0057",
+  "word": "discrepancy",
+  "pos": "noun",
+  "definition": "a difference between things that should match",
+  "example": "There was a discrepancy between the two reports.",
+  "topic": "academic",
+  "synonyms": [
+   "inconsistency",
+   "gap"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0058",
+  "word": "intrinsic",
+  "pos": "adj",
+  "definition": "belonging naturally; essential",
+  "example": "Curiosity is intrinsic to scientific work.",
+  "topic": "academic",
+  "synonyms": [
+   "inherent",
+   "innate"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0059",
+  "word": "proliferate",
+  "pos": "verb",
+  "definition": "increase rapidly in number",
+  "example": "Algae proliferate in warm, nutrient-rich water.",
+  "topic": "biology",
+  "synonyms": [
+   "multiply",
+   "spread"
+  ],
+  "level": 3
+ },
+ {
+  "id": "v0060",
+  "word": "paradigm",
+  "pos": "noun",
+  "definition": "a model or typical pattern",
+  "example": "Plate tectonics created a new paradigm in geology.",
+  "topic": "science",
+  "synonyms": [
+   "model",
+   "framework"
+  ],
+  "level": 3
+ }
+]
