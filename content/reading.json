@@ -1,38 +1,413 @@
 [
-  {
-    "id": "r001", "title": "Coral Bleaching", "level": 3, "minutes": 10,
-    "passage": "Coral reefs are built by tiny animals called polyps, which live in a symbiotic relationship with microscopic algae known as zooxanthellae. The algae live inside the coral's tissue and produce sugars through photosynthesis, supplying up to 90 percent of the coral's energy. In return, the coral provides the algae with shelter and the carbon dioxide they need.\n\nThis partnership is sensitive to temperature. When ocean water stays just 1 to 2 degrees Celsius above its normal summer maximum for several weeks, the algae begin producing harmful compounds. The coral responds by expelling them. Because the algae give coral much of its color, the coral turns white, a process called bleaching.\n\nBleaching is not immediately fatal. If temperatures return to normal quickly, corals can reacquire algae and recover. However, prolonged bleaching leaves corals starving and more susceptible to disease. Repeated events, which have become more frequent as oceans warm, give reefs less time to recover between episodes.\n\nResearchers are exploring several responses. Some are identifying heat-tolerant coral strains that could be bred and transplanted. Others argue that such interventions treat symptoms rather than causes, and that only reducing greenhouse gas emissions will protect reefs in the long term.",
-    "questions": [
-      { "id": "r001q1", "type": "factual", "stem": "According to paragraph 1, what do the algae provide to the coral?", "options": ["Protection from predators", "Most of the coral's energy", "Calcium for building reefs", "Carbon dioxide"], "answer": 1, "explanation": "The algae 'supply up to 90 percent of the coral's energy' through photosynthesis." },
-      { "id": "r001q2", "type": "vocabulary", "stem": "The word \"expelling\" in paragraph 2 is closest in meaning to", "options": ["absorbing", "feeding", "forcing out", "protecting"], "answer": 2, "explanation": "To expel is to force out; the coral pushes the algae out of its tissue." },
-      { "id": "r001q3", "type": "inference", "stem": "What can be inferred about a coral that bleaches for only a short time?", "options": ["It will certainly die", "It may survive if conditions improve", "It becomes permanently white", "It no longer needs algae"], "answer": 1, "explanation": "Paragraph 3: corals 'can reacquire algae and recover' if temperatures normalize quickly." },
-      { "id": "r001q4", "type": "factual", "stem": "Why are repeated bleaching events especially harmful?", "options": ["They kill the algae species permanently", "They reduce recovery time between events", "They make the water more acidic", "They attract more predators"], "answer": 1, "explanation": "Repeated events 'give reefs less time to recover between episodes.'" },
-      { "id": "r001q5", "type": "purpose", "stem": "Why does the author mention heat-tolerant coral strains?", "options": ["To prove bleaching is solved", "To present one proposed response and its criticism", "To explain why coral is white", "To describe how algae reproduce"], "answer": 1, "explanation": "Paragraph 4 introduces this intervention, then notes critics say it treats symptoms, not causes." },
-      { "id": "r001q6", "type": "negative factual", "stem": "All of the following are mentioned as effects of prolonged bleaching EXCEPT", "options": ["starvation", "greater vulnerability to disease", "loss of color", "faster reef growth"], "answer": 3, "explanation": "Faster growth is never mentioned; the others all appear in paragraphs 2–3." }
-    ]
-  },
-  {
-    "id": "r002", "title": "The Rise of Medieval Market Towns", "level": 3, "minutes": 10,
-    "passage": "Between the eleventh and thirteenth centuries, Western Europe experienced rapid growth in the number of market towns. Historians attribute this expansion to several interrelated factors. Agricultural innovations, including the heavy plow and three-field crop rotation, increased food production. As harvests became more abundant, fewer people were needed on farms, and surplus labor and produce became available for trade.\n\nLocal lords played a significant role. By granting a town the right to hold a weekly market, a lord could collect tolls and rents from merchants. These charters were valuable, and lords sometimes competed to establish markets on their lands, occasionally placing new towns only a day's walk from existing ones.\n\nThe growth of towns gradually altered social structures. Merchants and craftsmen formed guilds, associations that regulated prices, quality, and training. Over time, wealthy townspeople purchased charters granting their communities a degree of self-government, reducing the authority of the lords who had originally founded them.\n\nNot every town prospered. Many settlements founded during this period failed to attract enough trade and declined within a few generations. The Black Death of 1348 accelerated this process, as the sharp fall in population reduced demand for goods and left some marginal towns deserted.",
-    "questions": [
-      { "id": "r002q1", "type": "factual", "stem": "According to paragraph 1, how did agricultural innovations contribute to the growth of towns?", "options": ["They required more farm workers", "They created surplus labor and produce for trade", "They made lords wealthier than merchants", "They ended the need for markets"], "answer": 1, "explanation": "More food meant fewer farm workers were needed, freeing labor and produce for trade." },
-      { "id": "r002q2", "type": "inference", "stem": "Why did lords sometimes place new towns close to existing ones?", "options": ["To protect them militarily", "Because market charters generated income they wanted", "Because the land was more fertile", "To reduce merchants' tolls"], "answer": 1, "explanation": "Charters brought tolls and rents, so lords competed to establish markets on their own land." },
-      { "id": "r002q3", "type": "vocabulary", "stem": "The word \"regulated\" in paragraph 3 is closest in meaning to", "options": ["controlled", "ignored", "increased", "advertised"], "answer": 0, "explanation": "Guilds controlled prices, quality and training." },
-      { "id": "r002q4", "type": "factual", "stem": "What effect did town self-government have on lords?", "options": ["It increased their income", "It reduced their authority", "It made them guild members", "It had no effect"], "answer": 1, "explanation": "Charters of self-government reduced 'the authority of the lords who had originally founded them.'" },
-      { "id": "r002q5", "type": "rhetorical", "stem": "What is the main purpose of paragraph 4?", "options": ["To show that all towns succeeded", "To qualify the story of growth by noting failures", "To describe guild training", "To explain crop rotation"], "answer": 1, "explanation": "It adds a counterpoint: many towns declined, especially after the Black Death." },
-      { "id": "r002q6", "type": "factual", "stem": "How did the Black Death affect marginal towns?", "options": ["It increased demand for goods", "It reduced population and demand, leaving some deserted", "It caused lords to found more towns", "It strengthened guilds"], "answer": 1, "explanation": "The population fall cut demand and 'left some marginal towns deserted.'" }
-    ]
-  },
-  {
-    "id": "r003", "title": "How Memory Is Consolidated During Sleep", "level": 4, "minutes": 10,
-    "passage": "For much of the twentieth century, sleep was viewed as a passive state in which the brain simply rested. Empirical research over the past several decades has refuted this notion. Brain-imaging and recording studies show that the sleeping brain is highly active, and that this activity plays a central role in memory consolidation, the process by which new, fragile memories become stable.\n\nOne prominent hypothesis holds that during deep, slow-wave sleep the hippocampus, a region critical for forming new memories, replays patterns of activity from the day. These replays are thought to gradually transfer information to the neocortex, where long-term memories are stored. In rodent studies, neurons that fired as an animal explored a maze fired again in the same sequence while the animal slept.\n\nRapid eye movement (REM) sleep appears to serve a different function. Some researchers propose that REM sleep helps integrate new memories with existing knowledge, which may explain why people sometimes find creative solutions to problems after sleeping. The evidence here is less consistent, however, and the precise role of REM sleep remains debated.\n\nThe practical implications are substantial. Students who sleep after studying generally retain more than those who stay awake for an equivalent period. Conversely, chronic sleep deprivation is correlated with impaired learning, although researchers caution that correlation alone does not establish that lost sleep is the sole cause.",
-    "questions": [
-      { "id": "r003q1", "type": "factual", "stem": "According to paragraph 1, how has the scientific view of sleep changed?", "options": ["Sleep is now seen as purely restful", "Sleep is now seen as an active state important for memory", "Sleep is now considered unnecessary", "Sleep is now studied only in animals"], "answer": 1, "explanation": "Research 'refuted' the passive view; the sleeping brain is active and consolidates memory." },
-      { "id": "r003q2", "type": "vocabulary", "stem": "The word \"fragile\" in paragraph 1 is closest in meaning to", "options": ["easily damaged", "very large", "permanent", "complex"], "answer": 0, "explanation": "New memories are fragile, easily disrupted, before consolidation stabilizes them." },
-      { "id": "r003q3", "type": "purpose", "stem": "Why does the author mention rodents exploring a maze?", "options": ["To show rodents dream", "To provide evidence for the replay hypothesis", "To compare REM and slow-wave sleep", "To argue rodents learn faster than humans"], "answer": 1, "explanation": "Neurons firing in the same sequence during sleep supports the hippocampal replay idea." },
-      { "id": "r003q4", "type": "inference", "stem": "What does paragraph 3 suggest about the role of REM sleep?", "options": ["It is fully understood", "It is less certain than the role of slow-wave sleep", "It erases memories", "It has no relation to creativity"], "answer": 1, "explanation": "The evidence is 'less consistent' and its role 'remains debated.'" },
-      { "id": "r003q5", "type": "rhetorical", "stem": "Why do researchers 'caution' in the final sentence?", "options": ["Sleep deprivation improves learning", "A correlation does not prove sole causation", "Students are unreliable subjects", "Sleep studies are too expensive"], "answer": 1, "explanation": "The author notes correlation alone doesn't establish lost sleep as the sole cause." },
-      { "id": "r003q6", "type": "summary", "stem": "Which statement best summarizes the passage?", "options": ["Sleep is passive and mainly restores energy", "Sleep actively supports memory, with slow-wave sleep better understood than REM", "REM sleep is the only stage that matters for learning", "Sleep deprivation has no effect on students"], "answer": 1, "explanation": "Covers the main idea and the contrast between well-supported and debated findings." }
-    ]
-  }
+ {
+  "id": "r001",
+  "title": "Coral Bleaching",
+  "level": 3,
+  "minutes": 10,
+  "passage": "Coral reefs are built by tiny animals called polyps, which live in a symbiotic relationship with microscopic algae known as zooxanthellae. The algae live inside the coral's tissue and produce sugars through photosynthesis, supplying up to 90 percent of the coral's energy. In return, the coral provides the algae with shelter and the carbon dioxide they need.\n\nThis partnership is sensitive to temperature. When ocean water stays just 1 to 2 degrees Celsius above its normal summer maximum for several weeks, the algae begin producing harmful compounds. The coral responds by expelling them. Because the algae give coral much of its color, the coral turns white, a process called bleaching.\n\nBleaching is not immediately fatal. If temperatures return to normal quickly, corals can reacquire algae and recover. However, prolonged bleaching leaves corals starving and more susceptible to disease. Repeated events, which have become more frequent as oceans warm, give reefs less time to recover between episodes.\n\nResearchers are exploring several responses. Some are identifying heat-tolerant coral strains that could be bred and transplanted. Others argue that such interventions treat symptoms rather than causes, and that only reducing greenhouse gas emissions will protect reefs in the long term.",
+  "questions": [
+   {
+    "id": "r001q1",
+    "type": "factual",
+    "stem": "According to paragraph 1, what do the algae provide to the coral?",
+    "options": [
+     "Protection from predators",
+     "Most of the coral's energy",
+     "Calcium for building reefs",
+     "Carbon dioxide"
+    ],
+    "answer": 1,
+    "explanation": "The algae 'supply up to 90 percent of the coral's energy' through photosynthesis."
+   },
+   {
+    "id": "r001q2",
+    "type": "vocabulary",
+    "stem": "The word \"expelling\" in paragraph 2 is closest in meaning to",
+    "options": [
+     "absorbing",
+     "feeding",
+     "forcing out",
+     "protecting"
+    ],
+    "answer": 2,
+    "explanation": "To expel is to force out; the coral pushes the algae out of its tissue."
+   },
+   {
+    "id": "r001q3",
+    "type": "inference",
+    "stem": "What can be inferred about a coral that bleaches for only a short time?",
+    "options": [
+     "It will certainly die",
+     "It may survive if conditions improve",
+     "It becomes permanently white",
+     "It no longer needs algae"
+    ],
+    "answer": 1,
+    "explanation": "Paragraph 3: corals 'can reacquire algae and recover' if temperatures normalize quickly."
+   },
+   {
+    "id": "r001q4",
+    "type": "factual",
+    "stem": "Why are repeated bleaching events especially harmful?",
+    "options": [
+     "They kill the algae species permanently",
+     "They reduce recovery time between events",
+     "They make the water more acidic",
+     "They attract more predators"
+    ],
+    "answer": 1,
+    "explanation": "Repeated events 'give reefs less time to recover between episodes.'"
+   },
+   {
+    "id": "r001q5",
+    "type": "purpose",
+    "stem": "Why does the author mention heat-tolerant coral strains?",
+    "options": [
+     "To prove bleaching is solved",
+     "To present one proposed response and its criticism",
+     "To explain why coral is white",
+     "To describe how algae reproduce"
+    ],
+    "answer": 1,
+    "explanation": "Paragraph 4 introduces this intervention, then notes critics say it treats symptoms, not causes."
+   },
+   {
+    "id": "r001q6",
+    "type": "negative factual",
+    "stem": "All of the following are mentioned as effects of prolonged bleaching EXCEPT",
+    "options": [
+     "starvation",
+     "greater vulnerability to disease",
+     "loss of color",
+     "faster reef growth"
+    ],
+    "answer": 3,
+    "explanation": "Faster growth is never mentioned; the others all appear in paragraphs 2\u20133."
+   }
+  ],
+  "task": "academic"
+ },
+ {
+  "id": "r002",
+  "title": "The Rise of Medieval Market Towns",
+  "level": 3,
+  "minutes": 10,
+  "passage": "Between the eleventh and thirteenth centuries, Western Europe experienced rapid growth in the number of market towns. Historians attribute this expansion to several interrelated factors. Agricultural innovations, including the heavy plow and three-field crop rotation, increased food production. As harvests became more abundant, fewer people were needed on farms, and surplus labor and produce became available for trade.\n\nLocal lords played a significant role. By granting a town the right to hold a weekly market, a lord could collect tolls and rents from merchants. These charters were valuable, and lords sometimes competed to establish markets on their lands, occasionally placing new towns only a day's walk from existing ones.\n\nThe growth of towns gradually altered social structures. Merchants and craftsmen formed guilds, associations that regulated prices, quality, and training. Over time, wealthy townspeople purchased charters granting their communities a degree of self-government, reducing the authority of the lords who had originally founded them.\n\nNot every town prospered. Many settlements founded during this period failed to attract enough trade and declined within a few generations. The Black Death of 1348 accelerated this process, as the sharp fall in population reduced demand for goods and left some marginal towns deserted.",
+  "questions": [
+   {
+    "id": "r002q1",
+    "type": "factual",
+    "stem": "According to paragraph 1, how did agricultural innovations contribute to the growth of towns?",
+    "options": [
+     "They required more farm workers",
+     "They created surplus labor and produce for trade",
+     "They made lords wealthier than merchants",
+     "They ended the need for markets"
+    ],
+    "answer": 1,
+    "explanation": "More food meant fewer farm workers were needed, freeing labor and produce for trade."
+   },
+   {
+    "id": "r002q2",
+    "type": "inference",
+    "stem": "Why did lords sometimes place new towns close to existing ones?",
+    "options": [
+     "To protect them militarily",
+     "Because market charters generated income they wanted",
+     "Because the land was more fertile",
+     "To reduce merchants' tolls"
+    ],
+    "answer": 1,
+    "explanation": "Charters brought tolls and rents, so lords competed to establish markets on their own land."
+   },
+   {
+    "id": "r002q3",
+    "type": "vocabulary",
+    "stem": "The word \"regulated\" in paragraph 3 is closest in meaning to",
+    "options": [
+     "controlled",
+     "ignored",
+     "increased",
+     "advertised"
+    ],
+    "answer": 0,
+    "explanation": "Guilds controlled prices, quality and training."
+   },
+   {
+    "id": "r002q4",
+    "type": "factual",
+    "stem": "What effect did town self-government have on lords?",
+    "options": [
+     "It increased their income",
+     "It reduced their authority",
+     "It made them guild members",
+     "It had no effect"
+    ],
+    "answer": 1,
+    "explanation": "Charters of self-government reduced 'the authority of the lords who had originally founded them.'"
+   },
+   {
+    "id": "r002q5",
+    "type": "rhetorical",
+    "stem": "What is the main purpose of paragraph 4?",
+    "options": [
+     "To show that all towns succeeded",
+     "To qualify the story of growth by noting failures",
+     "To describe guild training",
+     "To explain crop rotation"
+    ],
+    "answer": 1,
+    "explanation": "It adds a counterpoint: many towns declined, especially after the Black Death."
+   },
+   {
+    "id": "r002q6",
+    "type": "factual",
+    "stem": "How did the Black Death affect marginal towns?",
+    "options": [
+     "It increased demand for goods",
+     "It reduced population and demand, leaving some deserted",
+     "It caused lords to found more towns",
+     "It strengthened guilds"
+    ],
+    "answer": 1,
+    "explanation": "The population fall cut demand and 'left some marginal towns deserted.'"
+   }
+  ],
+  "task": "academic"
+ },
+ {
+  "id": "r003",
+  "title": "How Memory Is Consolidated During Sleep",
+  "level": 4,
+  "minutes": 10,
+  "passage": "For much of the twentieth century, sleep was viewed as a passive state in which the brain simply rested. Empirical research over the past several decades has refuted this notion. Brain-imaging and recording studies show that the sleeping brain is highly active, and that this activity plays a central role in memory consolidation, the process by which new, fragile memories become stable.\n\nOne prominent hypothesis holds that during deep, slow-wave sleep the hippocampus, a region critical for forming new memories, replays patterns of activity from the day. These replays are thought to gradually transfer information to the neocortex, where long-term memories are stored. In rodent studies, neurons that fired as an animal explored a maze fired again in the same sequence while the animal slept.\n\nRapid eye movement (REM) sleep appears to serve a different function. Some researchers propose that REM sleep helps integrate new memories with existing knowledge, which may explain why people sometimes find creative solutions to problems after sleeping. The evidence here is less consistent, however, and the precise role of REM sleep remains debated.\n\nThe practical implications are substantial. Students who sleep after studying generally retain more than those who stay awake for an equivalent period. Conversely, chronic sleep deprivation is correlated with impaired learning, although researchers caution that correlation alone does not establish that lost sleep is the sole cause.",
+  "questions": [
+   {
+    "id": "r003q1",
+    "type": "factual",
+    "stem": "According to paragraph 1, how has the scientific view of sleep changed?",
+    "options": [
+     "Sleep is now seen as purely restful",
+     "Sleep is now seen as an active state important for memory",
+     "Sleep is now considered unnecessary",
+     "Sleep is now studied only in animals"
+    ],
+    "answer": 1,
+    "explanation": "Research 'refuted' the passive view; the sleeping brain is active and consolidates memory."
+   },
+   {
+    "id": "r003q2",
+    "type": "vocabulary",
+    "stem": "The word \"fragile\" in paragraph 1 is closest in meaning to",
+    "options": [
+     "easily damaged",
+     "very large",
+     "permanent",
+     "complex"
+    ],
+    "answer": 0,
+    "explanation": "New memories are fragile, easily disrupted, before consolidation stabilizes them."
+   },
+   {
+    "id": "r003q3",
+    "type": "purpose",
+    "stem": "Why does the author mention rodents exploring a maze?",
+    "options": [
+     "To show rodents dream",
+     "To provide evidence for the replay hypothesis",
+     "To compare REM and slow-wave sleep",
+     "To argue rodents learn faster than humans"
+    ],
+    "answer": 1,
+    "explanation": "Neurons firing in the same sequence during sleep supports the hippocampal replay idea."
+   },
+   {
+    "id": "r003q4",
+    "type": "inference",
+    "stem": "What does paragraph 3 suggest about the role of REM sleep?",
+    "options": [
+     "It is fully understood",
+     "It is less certain than the role of slow-wave sleep",
+     "It erases memories",
+     "It has no relation to creativity"
+    ],
+    "answer": 1,
+    "explanation": "The evidence is 'less consistent' and its role 'remains debated.'"
+   },
+   {
+    "id": "r003q5",
+    "type": "rhetorical",
+    "stem": "Why do researchers 'caution' in the final sentence?",
+    "options": [
+     "Sleep deprivation improves learning",
+     "A correlation does not prove sole causation",
+     "Students are unreliable subjects",
+     "Sleep studies are too expensive"
+    ],
+    "answer": 1,
+    "explanation": "The author notes correlation alone doesn't establish lost sleep as the sole cause."
+   },
+   {
+    "id": "r003q6",
+    "type": "summary",
+    "stem": "Which statement best summarizes the passage?",
+    "options": [
+     "Sleep is passive and mainly restores energy",
+     "Sleep actively supports memory, with slow-wave sleep better understood than REM",
+     "REM sleep is the only stage that matters for learning",
+     "Sleep deprivation has no effect on students"
+    ],
+    "answer": 1,
+    "explanation": "Covers the main idea and the contrast between well-supported and debated findings."
+   }
+  ],
+  "task": "academic"
+ },
+ {
+  "id": "d001",
+  "task": "daily",
+  "title": "Library notice: extended hours",
+  "level": 2,
+  "minutes": 3,
+  "passage": "CAMPUS LIBRARY \u2014 FINALS WEEK HOURS\n\nFrom December 7 to December 18, the main library will stay open 24 hours a day, Monday through Friday. Weekend hours (Saturday and Sunday) remain 9 a.m. to 10 p.m.\n\nStudy rooms on the 3rd floor must be reserved online and may be booked for a maximum of 3 hours per day. Rooms not claimed within 15 minutes of the reservation time will be released.\n\nA valid student ID is required to enter the building after 10 p.m.",
+  "questions": [
+   {
+    "id": "d001q1",
+    "type": "detail",
+    "stem": "What is the main purpose of the notice?",
+    "options": [
+     "To announce a new library building",
+     "To explain changed opening hours during finals",
+     "To advertise a study skills workshop",
+     "To report a library closure"
+    ],
+    "answer": 1,
+    "explanation": "It lists the special finals-week hours and related rules."
+   },
+   {
+    "id": "d001q2",
+    "type": "detail",
+    "stem": "What happens if a student arrives 20 minutes late for a reserved room?",
+    "options": [
+     "The reservation is extended",
+     "The student pays a fine",
+     "The room may be given to someone else",
+     "The student must show an ID"
+    ],
+    "answer": 2,
+    "explanation": "Unclaimed rooms are released after 15 minutes."
+   },
+   {
+    "id": "d001q3",
+    "type": "inference",
+    "stem": "A student wants to study at the library at 1 a.m. on Saturday. What can be inferred?",
+    "options": [
+     "The library will be closed",
+     "A student ID will not be needed",
+     "Study rooms are free to use without booking",
+     "The library will be open"
+    ],
+    "answer": 0,
+    "explanation": "24-hour opening is Monday\u2013Friday only; weekends close at 10 p.m."
+   }
+  ]
+ },
+ {
+  "id": "d002",
+  "task": "daily",
+  "title": "Email: group project meeting",
+  "level": 2,
+  "minutes": 3,
+  "passage": "From: Priya Nair\nTo: Environmental Science Group 4\nSubject: Change of plans for Thursday\n\nHi everyone,\n\nProfessor Lin just told me the lab is booked on Thursday afternoon, so we can't meet there at 3:00 as planned. I've reserved Room 214 in the Student Center for the same time instead.\n\nBefore we meet, could each of you upload your section of the draft to our shared folder by Wednesday night? That way we can spend Thursday combining everything rather than reading for the first time.\n\nMarco, could you bring the projector adapter? The one in Room 214 is missing.\n\nThanks,\nPriya",
+  "questions": [
+   {
+    "id": "d002q1",
+    "type": "detail",
+    "stem": "Why did the meeting location change?",
+    "options": [
+     "Room 214 is larger",
+     "The lab is not available",
+     "Professor Lin will attend",
+     "The Student Center is closer"
+    ],
+    "answer": 1,
+    "explanation": "The lab is booked on Thursday afternoon."
+   },
+   {
+    "id": "d002q2",
+    "type": "detail",
+    "stem": "What does Priya ask the group to do before the meeting?",
+    "options": [
+     "Read the professor's notes",
+     "Book a different room",
+     "Upload their draft sections",
+     "Prepare a presentation"
+    ],
+    "answer": 2,
+    "explanation": "Each member should upload their section by Wednesday night."
+   },
+   {
+    "id": "d002q3",
+    "type": "purpose",
+    "stem": "Why does Priya mention Marco?",
+    "options": [
+     "He booked Room 214",
+     "He needs to bring equipment",
+     "He missed the last meeting",
+     "He is writing the conclusion"
+    ],
+    "answer": 1,
+    "explanation": "She asks Marco to bring the projector adapter."
+   }
+  ]
+ },
+ {
+  "id": "d003",
+  "task": "daily",
+  "title": "Campus shuttle schedule change",
+  "level": 3,
+  "minutes": 3,
+  "passage": "SHUTTLE SERVICE UPDATE\n\nStarting Monday, January 12, Route B (North Campus \u2013 Downtown) will run every 20 minutes instead of every 30 minutes between 7 a.m. and 7 p.m. Evening service after 7 p.m. will continue every 40 minutes.\n\nDue to road construction on Elm Street, the Elm & 5th stop is temporarily closed. Riders should use the Maple Avenue stop, two blocks east.\n\nTrack shuttles in real time with the CampusGo app. Paper schedules are no longer printed.",
+  "questions": [
+   {
+    "id": "d003q1",
+    "type": "detail",
+    "stem": "How often will Route B run at 9 a.m. after the change?",
+    "options": [
+     "Every 20 minutes",
+     "Every 30 minutes",
+     "Every 40 minutes",
+     "Every hour"
+    ],
+    "answer": 0,
+    "explanation": "Between 7 a.m. and 7 p.m. it runs every 20 minutes."
+   },
+   {
+    "id": "d003q2",
+    "type": "detail",
+    "stem": "Why is the Elm & 5th stop closed?",
+    "options": [
+     "Low ridership",
+     "Road construction",
+     "A new route was added",
+     "Schedule changes"
+    ],
+    "answer": 1,
+    "explanation": "It is closed due to construction on Elm Street."
+   },
+   {
+    "id": "d003q3",
+    "type": "inference",
+    "stem": "What can be inferred about getting a schedule?",
+    "options": [
+     "Schedules are available at the library",
+     "Riders need to use the app",
+     "Drivers hand out schedules",
+     "The schedule has not been decided"
+    ],
+    "answer": 1,
+    "explanation": "Paper schedules are no longer printed; the app shows shuttles."
+   }
+  ]
+ }
 ]

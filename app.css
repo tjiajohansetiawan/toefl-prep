@@ -76,3 +76,22 @@ label { display: block; margin: 10px 0 4px; font-size: 14px; color: var(--muted)
 .bar { height: 10px; background: var(--line); border-radius: 99px; overflow: hidden; }
 .bar > i { display: block; height: 100%; background: var(--brand-2); }
 svg.chart { width: 100%; height: 160px; }
+
+/* v2 */
+.gear { background: none; padding: 4px 6px; font-size: 20px; }
+button.icon { padding: 4px 10px; font-size: 16px; vertical-align: middle; }
+.cwords { line-height: 2.4; }
+.cw { white-space: nowrap; }
+.cw input { width: auto; padding: 2px 4px; border: 0; border-bottom: 2px solid var(--brand-2); border-radius: 0;
+  background: transparent; font: inherit; color: var(--brand-2); min-width: 2.5em; }
+.cw input.ok { border-color: var(--ok); color: var(--ok); }
+.cw input.bad { border-color: var(--bad); color: var(--bad); text-decoration: line-through; }
+.cw .fix { color: var(--ok); font-weight: 700; margin-left: 2px; }
+.chips, .answer-line { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.answer-line { min-height: 52px; padding: 8px; border: 1px dashed var(--line); border-radius: 10px; align-items: center; }
+.chip { padding: 8px 12px; border-radius: 99px; background: var(--card); color: var(--ink); border: 1px solid var(--brand-2); }
+.chip.given { border-style: dashed; color: var(--muted); }
+.okText { color: var(--ok); font-weight: 700; } .badText { color: var(--bad); font-weight: 700; }
+.rate3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.rate3 button:nth-child(1) { background: var(--ok); } .rate3 button:nth-child(3) { background: var(--bad); }
+#area > * { margin-top: 10px; }

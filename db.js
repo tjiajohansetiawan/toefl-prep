@@ -1,13 +1,14 @@
 // Minimal promise wrapper around IndexedDB. All user data stays on the device.
 const DB = (() => {
   const NAME = 'toefl-prep';
-  const VERSION = 1;
+  const VERSION = 2;
   const STORES = {
     srs: 'wordId',        // spaced-repetition state per vocab word
     attempts: 'id',       // every graded answer (reading)
     drafts: 'id',         // writing drafts
     settings: 'key',      // key/value settings
-    content: 'kind'       // imported content packs: vocab | reading | writing
+    content: 'kind',      // imported content packs by kind
+    recordings: 'id'      // speaking recordings (audio blobs)
   };
   let dbp;
 

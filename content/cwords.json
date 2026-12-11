@@ -1,0 +1,20 @@
+[
+ {
+  "id": "c001",
+  "title": "Photosynthesis",
+  "level": 3,
+  "text": "Plants produce their own food through a process called photosynthesis. {Du|ring} this process, {pla|nts} absorb sunlight {us|ing} a green pigment {cal|led} chlorophyll. {Th|ey} combine carbon dioxide {fr|om} the air with {wa|ter} from the soil {t|o} make glucose, {a|nd} they release oxygen {a|s} a by-product. Almost all life on Earth depends on this process."
+ },
+ {
+  "id": "c002",
+  "title": "Urban heat islands",
+  "level": 3,
+  "text": "Cities are often warmer than the surrounding countryside. {Th|is} effect is known {a|s} an urban heat island. {Bu|ildings} and roads absorb {he|at} during the day {a|nd} release it slowly {a|t} night. In addition, {cit|ies} have fewer trees {th|at} provide shade and {co|ol} the air. Planting more trees is one common solution."
+ },
+ {
+  "id": "c003",
+  "title": "The printing press",
+  "level": 4,
+  "text": "The invention of the printing press in the fifteenth century transformed European society. {Bef|ore} its development, books {we|re} copied by hand, {wh|ich} made them rare {a|nd} expensive. The press {all|owed} texts to be {prod|uced} quickly and cheaply. {A|s} a result, literacy {spr|ead} and new ideas {circ|ulated} more widely than ever before."
+ }
+]

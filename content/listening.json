@@ -1,0 +1,215 @@
+[
+ {
+  "id": "l001",
+  "type": "choose-response",
+  "title": "Choose a Response (set 1)",
+  "script": [
+   {
+    "s": "W",
+    "t": "Do you know if the bookstore is still open?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "l001q1",
+    "stem": "Choose the best response.",
+    "options": [
+     "I think it closes at six.",
+     "Yes, I bought two books.",
+     "The store is downtown.",
+     "It's on the second floor of the library."
+    ],
+    "answer": 0,
+    "explanation": "The question asks whether it is open; the closing time answers it."
+   }
+  ]
+ },
+ {
+  "id": "l002",
+  "type": "choose-response",
+  "title": "Choose a Response (set 2)",
+  "script": [
+   {
+    "s": "M",
+    "t": "Would you mind if I borrowed your notes from Tuesday?"
+   }
+  ],
+  "questions": [
+   {
+    "id": "l002q1",
+    "stem": "Choose the best response.",
+    "options": [
+     "Yes, Tuesday is fine.",
+     "Not at all, I'll send them tonight.",
+     "I mind the lecture.",
+     "They were very long notes."
+    ],
+    "answer": 1,
+    "explanation": "'Would you mind' is answered with 'Not at all' to agree."
+   }
+  ]
+ },
+ {
+  "id": "l003",
+  "type": "conversation",
+  "title": "Talking to a classmate about a lab report",
+  "script": [
+   {
+    "s": "M",
+    "t": "Hey Sara, did you finish the chemistry lab report?"
+   },
+   {
+    "s": "W",
+    "t": "Almost. I'm stuck on the data analysis part. My numbers don't match the expected values."
+   },
+   {
+    "s": "M",
+    "t": "Same here. I think the scale in the lab was not calibrated. A few people mentioned it."
+   },
+   {
+    "s": "W",
+    "t": "That would explain it. Should we email the teaching assistant?"
+   },
+   {
+    "s": "M",
+    "t": "Good idea. Let's ask if we can explain the error in our discussion section instead of redoing the experiment."
+   }
+  ],
+  "questions": [
+   {
+    "id": "l003q1",
+    "stem": "What problem do the students have?",
+    "options": [
+     "They lost their lab notes",
+     "Their results do not match expectations",
+     "They missed the lab session",
+     "The report deadline changed"
+    ],
+    "answer": 1,
+    "explanation": "Their numbers don't match the expected values."
+   },
+   {
+    "id": "l003q2",
+    "stem": "What does the man think caused the problem?",
+    "options": [
+     "A calculation mistake",
+     "An uncalibrated scale",
+     "Wrong chemicals",
+     "The teaching assistant's instructions"
+    ],
+    "answer": 1,
+    "explanation": "He says the scale was not calibrated."
+   },
+   {
+    "id": "l003q3",
+    "stem": "What will the students probably do next?",
+    "options": [
+     "Repeat the experiment",
+     "Email the teaching assistant",
+     "Change their data",
+     "Drop the course"
+    ],
+    "answer": 1,
+    "explanation": "They agree to email the TA."
+   }
+  ]
+ },
+ {
+  "id": "l004",
+  "type": "announcement",
+  "title": "Announcement: career fair",
+  "script": [
+   {
+    "s": "N",
+    "t": "Attention students. The spring career fair will take place next Wednesday from ten a.m. to three p.m. in the main gym. More than sixty companies will attend, including several in engineering and health care. Students are strongly encouraged to bring printed copies of their r\u00e9sum\u00e9. The Career Center will offer free r\u00e9sum\u00e9 reviews this Monday and Tuesday, but appointments are limited, so please sign up online as soon as possible."
+   }
+  ],
+  "questions": [
+   {
+    "id": "l004q1",
+    "stem": "What is the announcement mainly about?",
+    "options": [
+     "A new gym schedule",
+     "An upcoming career fair",
+     "Changes to health care courses",
+     "A r\u00e9sum\u00e9 writing class for credit"
+    ],
+    "answer": 1,
+    "explanation": "It announces the spring career fair."
+   },
+   {
+    "id": "l004q2",
+    "stem": "What are students advised to do?",
+    "options": [
+     "Arrive before ten a.m.",
+     "Bring printed r\u00e9sum\u00e9s",
+     "Visit companies online",
+     "Pay a registration fee"
+    ],
+    "answer": 1,
+    "explanation": "Students are encouraged to bring printed copies of their r\u00e9sum\u00e9."
+   },
+   {
+    "id": "l004q3",
+    "stem": "Why should students sign up for reviews soon?",
+    "options": [
+     "Reviews cost more later",
+     "Appointment numbers are limited",
+     "The fair was moved earlier",
+     "The Career Center is closing"
+    ],
+    "answer": 1,
+    "explanation": "Appointments are limited."
+   }
+  ]
+ },
+ {
+  "id": "l005",
+  "type": "academic-talk",
+  "title": "Academic talk: animal migration",
+  "script": [
+   {
+    "s": "P",
+    "t": "Today let's look at how migrating birds find their way over thousands of kilometers. Researchers believe birds use several cues at once. First, many species use the sun as a compass during the day, adjusting for its movement across the sky. At night, some birds navigate using star patterns. In experiments, birds raised under a planetarium sky oriented themselves according to the artificial stars. A third cue is Earth's magnetic field. Birds appear to sense it, possibly through special proteins in their eyes. So rather than relying on a single method, birds combine information, which makes their navigation remarkably reliable even when one cue, such as the sun on a cloudy day, is unavailable."
+   }
+  ],
+  "questions": [
+   {
+    "id": "l005q1",
+    "stem": "What is the talk mainly about?",
+    "options": [
+     "Why birds migrate",
+     "How birds navigate during migration",
+     "How weather affects birds",
+     "The history of planetariums"
+    ],
+    "answer": 1,
+    "explanation": "The talk explains navigation cues."
+   },
+   {
+    "id": "l005q2",
+    "stem": "Why does the professor mention the planetarium experiment?",
+    "options": [
+     "To show birds can use star patterns",
+     "To show birds dislike artificial light",
+     "To describe how stars are formed",
+     "To explain the magnetic field"
+    ],
+    "answer": 0,
+    "explanation": "Birds oriented by the artificial stars, showing star-based navigation."
+   },
+   {
+    "id": "l005q3",
+    "stem": "According to the professor, why is bird navigation reliable?",
+    "options": [
+     "Birds fly only in clear weather",
+     "Birds combine several cues",
+     "Birds follow older birds",
+     "Birds memorize every route"
+    ],
+    "answer": 1,
+    "explanation": "Combining cues means one missing cue doesn't stop them."
+   }
+  ]
+ }
+]

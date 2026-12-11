@@ -1,0 +1,40 @@
+[
+ {
+  "id": "s001",
+  "type": "repeat",
+  "title": "Listen and Repeat: campus tour",
+  "sentences": [
+   "Welcome to the student center.",
+   "The library is on your left.",
+   "Meals are served from seven until nine.",
+   "Please show your student card at the entrance.",
+   "The fitness center is open to all registered students.",
+   "If you need help, ask any staff member wearing a blue shirt.",
+   "Tours of the science building start every hour on the hour."
+  ]
+ },
+ {
+  "id": "s002",
+  "type": "interview",
+  "title": "Interview: study habits",
+  "seconds": 45,
+  "prompts": [
+   "Tell me about the place where you usually study. Why do you like it?",
+   "Some students prefer studying alone, while others prefer groups. Which do you prefer, and why?",
+   "Do you think technology helps students learn, or does it distract them? Explain your view.",
+   "If your university could add one new service for students, what should it be?"
+  ]
+ },
+ {
+  "id": "s003",
+  "type": "interview",
+  "title": "Interview: cities and transport",
+  "seconds": 45,
+  "prompts": [
+   "How do you usually get around in your city?",
+   "What is one change that would improve public transportation where you live?",
+   "Should cities ban cars from downtown areas? Why or why not?",
+   "Some people think working from home will reduce traffic permanently. Do you agree?"
+  ]
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "id": "b001",
+  "title": "Campus conversations (set 1)",
+  "items": [
+   {
+    "id": "b001i1",
+    "context": "I am looking for the science center.",
+    "answer": "Could you tell me where the science center is?",
+    "distractors": [
+     "does"
+    ]
+   },
+   {
+    "id": "b001i2",
+    "context": "How was the lecture this morning?",
+    "answer": "It was more interesting than I expected.",
+    "distractors": [
+     "most"
+    ]
+   },
+   {
+    "id": "b001i3",
+    "context": "Did you finish the reading assignment?",
+    "answer": "I have not had time to start it yet.",
+    "distractors": [
+     "did"
+    ]
+   },
+   {
+    "id": "b001i4",
+    "context": "Why is the caf\u00e9 so crowded today?",
+    "answer": "They are offering free coffee to students.",
+    "distractors": [
+     "offer"
+    ]
+   },
+   {
+    "id": "b001i5",
+    "context": "When is the essay due?",
+    "answer": "The professor said it is due next Friday.",
+    "given": [
+     "The"
+    ],
+    "distractors": [
+     "says"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b002",
+  "title": "Campus conversations (set 2)",
+  "items": [
+   {
+    "id": "b002i1",
+    "context": "Are you joining the study group tonight?",
+    "answer": "I would join if I did not have work.",
+    "distractors": [
+     "will"
+    ]
+   },
+   {
+    "id": "b002i2",
+    "context": "What did the advisor recommend?",
+    "answer": "She suggested that I take statistics first.",
+    "distractors": [
+     "taking"
+    ]
+   },
+   {
+    "id": "b002i3",
+    "context": "Is the lab open on weekends?",
+    "answer": "Nobody knows whether it opens on Saturday.",
+    "distractors": [
+     "if"
+    ]
+   },
+   {
+    "id": "b002i4",
+    "context": "Where did you get that textbook?",
+    "answer": "I borrowed it from a friend in my class.",
+    "distractors": [
+     "lent"
+    ]
+   },
+   {
+    "id": "b002i5",
+    "context": "How long have you lived in the dorm?",
+    "answer": "I have been living here since September.",
+    "distractors": [
+     "for"
+    ]
+   }
+  ]
+ }
+]

@@ -13,21 +13,23 @@
 <body>
   <header class="topbar">
     <h1 id="screenTitle">TOEFL Prep</h1>
-    <span id="offlineBadge" class="badge hidden">Offline</span>
+    <span class="row" style="flex:0;gap:8px"><span id="offlineBadge" class="badge hidden">Offline</span>
+    <button class="gear" data-route="settings" aria-label="Settings">⚙️</button></span>
   </header>
 
   <main id="view" aria-live="polite"></main>
 
   <nav class="tabbar" aria-label="Main">
     <button data-route="home" class="active">🏠<span>Home</span></button>
-    <button data-route="vocab">🃏<span>Vocab</span></button>
     <button data-route="reading">📖<span>Reading</span></button>
+    <button data-route="listening">🎧<span>Listening</span></button>
     <button data-route="writing">✍️<span>Writing</span></button>
+    <button data-route="speaking">🎤<span>Speaking</span></button>
     <button data-route="progress">📈<span>Progress</span></button>
-    <button data-route="settings">⚙️<span>Settings</span></button>
   </nav>
 
   <script src="db.js"></script>
+  <script src="grading.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

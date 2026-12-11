@@ -1,10 +1,11 @@
 // Service worker: cache-first so the app runs fully offline after first load.
 // Bump VERSION whenever any app file or bundled content changes.
-const VERSION = 'toefl-v1.0.0';
+const VERSION = 'toefl-v2.0.0';
 const ASSETS = [
-  './', 'index.html', 'app.css', 'app.js', 'db.js', 'manifest.json',
+  './', 'index.html', 'app.css', 'app.js', 'db.js', 'grading.js', 'manifest.json',
   'icons/icon-192.png', 'icons/icon-512.png',
-  'content/vocab.json', 'content/reading.json', 'content/writing.json'
+  'content/vocab.json', 'content/reading.json', 'content/writing.json',
+  'content/cwords.json', 'content/build.json', 'content/listening.json', 'content/speaking.json'
 ];
 
 self.addEventListener('install', e => {
