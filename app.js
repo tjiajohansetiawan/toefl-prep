@@ -143,18 +143,54 @@ const audioEl = blob => { const url = URL.createObjectURL(blob); cleanups.push((
 /* ---------- Router ---------- */
 const routes = { home, vocab, reading, listening, writing, speaking, progress, settings };
 const titles = { home: 'TOEFL Prep', vocab: 'Vocabulary', reading: 'Reading', listening: 'Listening', writing: 'Writing', speaking: 'Speaking', progress: 'Progress', settings: 'Settings' };
+// Hash routing (#reading/set/d001) so Android's back button returns to the previous screen.
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+const vt = fn => (!document.startViewTransition || RM.matches) ? fn() : document.startViewTransition(fn);
 function go(route, ...args) {
-  stopAll();
-  document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('active', b.dataset.route === route));
-  $('#screenTitle').textContent = titles[route];
-  window.scrollTo(0, 0);
-  routes[route](...args);
+  const hash = '#' + [route, ...args].join('/');
+  if (location.hash === hash) render(); else location.hash = hash;
 }
+function render() {
+  const [r, ...args] = decodeURIComponent(location.hash.slice(1)).split('/');
+  const route = routes[r] ? r : 'home';
+  stopAll();
+  vt(() => {
+    document.querySelectorAll('.tabbar button').forEach(b => b.classList.toggle('active', b.dataset.route === route));
+    document.body.dataset.section = SECTIONS.includes(route) ? route : '';
+    $('#screenTitle').textContent = titles[route];
+    window.scrollTo(0, 0);
+    return routes[route](...args.filter(Boolean));
+  });
+}
+addEventListener('hashchange', render);
 document.querySelectorAll('[data-route]').forEach(b => b.addEventListener('click', () => go(b.dataset.route)));
 
+/* Theme: auto -> light -> dark, stored per device, follows the OS while on auto */
+const mqLight = matchMedia('(prefers-color-scheme: light)');
+function applyTheme(mode) {
+  const h = document.documentElement;
+  h.dataset.theme = mode === 'auto' ? (mqLight.matches ? 'light' : 'dark') : mode; h.dataset.themeMode = mode;
+  $('#themeBtn').textContent = { auto: '🌓', light: '☀️', dark: '🌙' }[mode];
+  $('#themeBtn').setAttribute('aria-label', 'Theme: ' + mode);
+  $('meta[name=theme-color]').content = h.dataset.theme === 'dark' ? '#0B1622' : '#EEF2F6';
+  try { localStorage.setItem('toefl-theme', mode); } catch (e) { /* storage blocked */ }
+}
+let themeMode = document.documentElement.dataset.themeMode || 'auto';   // tracked synchronously: fast taps never skip a step
+$('#themeBtn').addEventListener('click', () => {
+  themeMode = { auto: 'light', light: 'dark', dark: 'auto' }[themeMode];
+  applyTheme(themeMode);                             // no view transition: its overlay swallows quick second taps
+});
+mqLight.addEventListener('change', () => { if (document.documentElement.dataset.themeMode === 'auto') applyTheme('auto'); });
+
 const listItem = (attrs, title, sub, pill, ok) =>
-  `<div class="list-item" ${attrs}><span>${esc(title)}<br><span class="muted">${esc(sub)}</span></span><span class="pill ${ok ? 'ok' : ''}">${esc(pill)}</span></div>`;
-function bindList(route) { view.querySelectorAll('[data-open]').forEach(el => el.addEventListener('click', () => go(route, ...el.dataset.open.split(':')))); }
+  `<div class="list-item" ${attrs} role="button" tabindex="0"><span class="grow"><b>${esc(title)}</b><br><span class="muted">${esc(sub)}</span></span><span class="pill ${ok ? 'ok' : ''}">${esc(pill)}</span></div>`;
+function bindList(route) {
+  view.querySelectorAll('[data-open]').forEach(el => {
+    const open = () => go(route, ...el.dataset.open.split(':'));
+    el.addEventListener('click', open);
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+  });
+}
 
 /* ---------- Home ---------- */
 async function home() {
@@ -164,23 +200,41 @@ async function home() {
   const daysLeft = s.testDate ? Math.ceil((new Date(s.testDate) - new Date(today())) / DAY) : null;
   const ungraded = (await DB.all('drafts')).filter(d => d.status === 'ungraded').length;
   const bands = await sectionBands();
+  // A section counts as done today once at least one item was practiced in it.
+  const todays = (await DB.all('attempts')).filter(a => a.date === today());
+  const doneSec = sec => todays.some(a => (a.section || 'reading') === sec);
+  const vocabDone = dueCount + newCount === 0;
+  const plan = [
+    { go: 'vocab', sec: '', ico: '🃏', t: 'Vocabulary', sub: vocabDone ? 'All reviews done' : `${dueCount} due · ${newCount} new`, done: vocabDone },
+    { go: 'reading', sec: 'reading', ico: '📖', t: 'Reading', sub: 'Complete the Words + 1 passage', done: doneSec('reading') },
+    { go: 'listening', sec: 'listening', ico: '🎧', t: 'Listening', sub: '1 set · audio plays once', done: doneSec('listening') },
+    { go: 'writing', sec: 'writing', ico: '✍️', t: 'Writing', sub: 'Build a Sentence or 1 timed task', done: doneSec('writing') },
+    { go: 'speaking', sec: 'speaking', ico: '🎤', t: 'Speaking', sub: 'Listen and Repeat', done: doneSec('speaking') }
+  ];
+  const doneCount = plan.filter(p => p.done).length;
   view.innerHTML = `
-    <div class="grid">
-      <div class="card stat"><b>${st}</b><span class="muted">day streak</span></div>
-      <div class="card stat"><b>${daysLeft ?? '—'}</b><span class="muted">${daysLeft === null ? 'set test date' : 'days to test'}</span></div>
+    <div class="card hero">
+      <div class="hero-row">
+        <div><div class="sub">${daysLeft === null ? 'Set your test date in ⚙️' : daysLeft >= 0 ? 'Days to test' : 'Test date passed'}</div>
+          <div class="big">${daysLeft === null ? '—' : Math.abs(daysLeft)}</div></div>
+        <div class="streak"><div class="sub">Streak</div><div class="big">${st}🔥</div></div>
+      </div>
+      <div class="meter" role="progressbar" aria-label="Today's plan" aria-valuemin="0" aria-valuemax="5" aria-valuenow="${doneCount}"><i style="width:${doneCount * 20}%"></i></div>
+      <div class="sub" style="margin-top:6px">Today: ${doneCount} of 5 done</div>
     </div>
     <div class="card"><h2>Today's plan</h2>
-      <div class="list-item" data-go="vocab"><span>🃏 Vocab: ${dueCount} due + ${newCount} new</span><span class="pill ${dueCount + newCount ? '' : 'ok'}">${dueCount + newCount ? 'Start' : 'Done'}</span></div>
-      <div class="list-item" data-go="reading"><span>📖 Reading: 1 Complete the Words + 1 passage</span><span class="pill">Go</span></div>
-      <div class="list-item" data-go="listening"><span>🎧 Listening: 1 set (audio plays once)</span><span class="pill">Go</span></div>
-      <div class="list-item" data-go="writing"><span>✍️ Writing: Build a Sentence or 1 timed task</span><span class="pill">Go</span></div>
-      <div class="list-item" data-go="speaking"><span>🎤 Speaking: Listen and Repeat</span><span class="pill">Go</span></div>
-      ${ungraded ? `<div class="list-item" data-go="settings"><span>📤 ${ungraded} essay(s) waiting for Claude grading</span><span class="pill">Export</span></div>` : ''}
+      ${plan.map(p => `<div class="list-item ${p.done ? 'done' : ''}" data-go="${p.go}" ${p.sec ? `data-sec="${p.sec}"` : ''} role="button" tabindex="0">
+        <span class="ico" aria-hidden="true">${p.ico}</span><span class="grow"><b>${p.t}</b><br><span class="muted">${p.sub}</span></span>
+        <span class="pill ${p.done ? 'ok' : ''}">${p.done ? '✓ Done' : 'Start'}</span></div>`).join('')}
+      ${ungraded ? `<div class="list-item" data-go="settings" role="button" tabindex="0"><span class="ico" aria-hidden="true">📤</span><span class="grow"><b>${ungraded} essay(s) to grade</b><br><span class="muted">Send to Claude when online</span></span><span class="pill">Export</span></div>` : ''}
     </div>
-    <div class="card"><h2>Estimated bands <span class="muted">(1–6, practice estimate)</span></h2>
-      <div class="grid">${SECTIONS.map(sec => `<div class="stat"><b>${bands[sec] ?? '—'}</b><span class="muted">${sec}</span></div>`).join('')}</div></div>
-    <p class="muted">Target: ${esc(s.targetScore)}</p>`;
-  view.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => go(el.dataset.go)));
+    <div class="card"><h2>Estimated bands</h2><p class="muted">1–6 scale · practice estimate</p>
+      <div class="rings">${SECTIONS.map(sec => `<div data-sec="${sec}"><div class="ring" style="--v:${bands[sec] ? Math.round(bands[sec] / 6 * 100) : 0}"><b>${bands[sec] ?? '—'}</b></div>${sec}</div>`).join('')}</div></div>
+    <p class="muted" style="text-align:center">Target: ${esc(s.targetScore)}</p>`;
+  view.querySelectorAll('[data-go]').forEach(el => {
+    el.addEventListener('click', () => go(el.dataset.go));
+    el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(el.dataset.go); } });
+  });
 }
 
 /* ---------- Vocab ---------- */
@@ -219,7 +273,7 @@ async function vocab() {
 function mcqHtml(questions) {
   return questions.map((q, qi) => `
     <div class="q" data-q="${q.id}"><b>${qi + 1}. ${esc(q.stem)}</b>
-      ${q.options.map((o, oi) => `<button class="opt" data-oi="${oi}">${'ABCD'[oi]}. ${esc(o)}</button>`).join('')}
+      ${q.options.map((o, oi) => `<button class="opt" data-oi="${oi}"><span class="letter">${'ABCD'[oi]}</span><span>${esc(o)}</span></button>`).join('')}
       <div class="explain hidden">${esc(q.explanation)}</div></div>`).join('');
 }
 function bindMcq(questions, onSubmit) {
@@ -265,7 +319,7 @@ async function reading(kind, id) {
   if (kind === 'cwords') return completeWords(id);
   const set = content.reading.find(r => r.id === id);
   view.innerHTML = `
-    <div class="row"><button class="secondary" id="back">← Reading</button><span class="timer" id="timer"></span></div>
+    <div class="row toolbar"><button class="secondary" id="back">← Reading</button><span class="timer" id="timer"></span></div>
     <div class="card"><h2>${esc(set.title)}</h2><div class="passage">${esc(set.passage)}</div></div>
     <div class="card">${mcqHtml(set.questions)}<button id="submit">Submit answers</button></div>`;
   backBtn('', 'reading');
@@ -277,7 +331,7 @@ function completeWords(id) {
   const set = content.cwords.find(c => c.id === id);
   const { parts, blanks } = G.parseCompleteWords(set.text);
   view.innerHTML = `
-    <div class="row"><button class="secondary" id="back">← Reading</button><span class="timer" id="timer"></span></div>
+    <div class="row toolbar"><button class="secondary" id="back">← Reading</button><span class="timer" id="timer"></span></div>
     <div class="card"><h2>${esc(set.title)}</h2><p class="muted">Type the missing letters to complete each word.</p>
       <p class="cwords">${parts.map(p => p.t === 'text' ? esc(p.v) :
         `<span class="cw"><b>${esc(p.shown)}</b><input data-i="${p.i}" size="${p.missing.length}" maxlength="${p.missing.length + 2}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="missing letters ${p.i + 1}"></span>`).join('')}</p>
@@ -366,7 +420,7 @@ function buildSentence(setId) {
     const chosen = [];
     const render = (checked = null) => {
       view.innerHTML = `
-        <div class="row"><button class="secondary" id="back">← Writing</button><span class="muted" style="text-align:right">${i + 1} / ${set.items.length}</span></div>
+        <div class="row toolbar"><button class="secondary" id="back">← Writing</button><span class="muted" style="text-align:right">${i + 1} / ${set.items.length}</span></div>
         <div class="card"><p class="muted">Speaker A:</p><p><b>${esc(it.context)}</b></p><p class="muted">Speaker B: make an appropriate reply.</p>
           <div class="answer-line">${(it.given || []).map(w => `<span class="chip given">${esc(w)}</span>`).join('')}${chosen.map((c, n) => `<button class="chip" data-un="${n}">${esc(c.w)}</button>`).join('') || '<span class="muted">Tap words below…</span>'}</div>
           <div class="chips">${chips.filter(c => !chosen.includes(c)).map(c => `<button class="chip" data-k="${c.k}">${esc(c.w)}</button>`).join('')}</div>
@@ -393,7 +447,7 @@ function writingTask(promptId) {
   const p = content.writing.find(x => x.id === promptId);
   const draftId = uid();
   view.innerHTML = `
-    <div class="row"><button class="secondary" id="back">← Back</button><span class="timer" id="timer"></span><span class="muted" id="wc">0 words</span></div>
+    <div class="row toolbar"><button class="secondary" id="back">← Back</button><span class="timer" id="timer"></span><span class="muted" id="wc">0 words</span></div>
     <div class="card"><h2>${esc(p.title)}</h2><p style="white-space:pre-line">${esc(p.prompt)}</p></div>
     <textarea id="txt" placeholder="Type your response…" spellcheck="false" autocapitalize="sentences"></textarea>
     <div class="row" style="margin-top:10px"><button id="save">Save draft</button></div>`;
@@ -406,6 +460,7 @@ function writingTask(promptId) {
     if (final) go('writing');
   };
   const autosave = setInterval(() => save(false), 30000); cleanups.push(() => clearInterval(autosave));
+  cleanups.push(() => { save(false); });              // also saves when leaving via Android back
   txt.addEventListener('input', () => { $('#wc').textContent = `${words(txt.value)} words`; });
   $('#back').onclick = async () => { await save(false); go('writing'); };
   $('#save').onclick = () => save(true);
@@ -447,7 +502,7 @@ function listenRepeat(set) {
     if (i >= set.sentences.length) { view.innerHTML = `<div class="card flash"><div class="word">✅ Set complete</div><button id="back">← Speaking</button></div>`; backBtn('', 'speaking'); return; }
     const sentence = set.sentences[i];
     view.innerHTML = `
-      <div class="row"><button class="secondary" id="back">← Speaking</button><span class="muted" style="text-align:right">${i + 1} / ${set.sentences.length}</span></div>
+      <div class="row toolbar"><button class="secondary" id="back">← Speaking</button><span class="muted" style="text-align:right">${i + 1} / ${set.sentences.length}</span></div>
       <div class="card"><h2>Listen and Repeat</h2>
         <button id="play">▶ Play sentence</button><p class="muted" id="status">Listen once, then repeat it exactly.</p>
         <div id="area"></div></div>`;
@@ -483,7 +538,7 @@ function interview(set) {
     if (i >= set.prompts.length) { view.innerHTML = `<div class="card flash"><div class="word">✅ Interview complete</div><p class="muted">Replay your answers under My recordings.</p><button id="back">← Speaking</button></div>`; backBtn('', 'speaking'); return; }
     const prompt = set.prompts[i];
     view.innerHTML = `
-      <div class="row"><button class="secondary" id="back">← Speaking</button><span class="timer" id="timer">${fmtTime(secs)}</span><span class="muted" style="text-align:right">${i + 1} / ${set.prompts.length}</span></div>
+      <div class="row toolbar"><button class="secondary" id="back">← Speaking</button><span class="timer" id="timer">${fmtTime(secs)}</span><span class="muted" style="text-align:right">${i + 1} / ${set.prompts.length}</span></div>
       <div class="card"><h2>Interview question</h2><p class="muted" id="status">Press play to hear the question. Recording starts when it ends.</p>
         <button id="play">▶ Play question</button><div id="area"></div></div>`;
     backBtn('', 'speaking');
@@ -553,7 +608,7 @@ async function progress() {
 
   view.innerHTML = `
     <div class="card"><h2>Estimated band (1–6)</h2>
-      <div class="grid">${SECTIONS.map(s => `<div class="stat"><b>${bands[s] ?? '—'}</b><span class="muted">${s}</span></div>`).join('')}</div>
+      <div class="rings">${SECTIONS.map(sec => `<div data-sec="${sec}"><div class="ring" style="--v:${bands[sec] ? Math.round(bands[sec] / 6 * 100) : 0}"><b>${bands[sec] ?? '—'}</b></div>${sec}</div>`).join('')}</div>
       <p class="muted">Overall: <b>${overall ?? '— (practice all 4 sections)'}</b>. Practice estimate from your latest 60 items per section; not an ETS score. Check with an official practice test.</p></div>
     <div class="grid">
       <div class="card stat"><b>${srs.length}</b><span class="muted">words started</span></div>
@@ -660,6 +715,7 @@ addEventListener('online', updateOnline); addEventListener('offline', updateOnli
   updateOnline();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(e => console.warn('SW failed', e));
   DB.persist();
+  applyTheme(document.documentElement.dataset.themeMode || 'auto');
   await loadContent();
-  go('home');
+  render();
 })();

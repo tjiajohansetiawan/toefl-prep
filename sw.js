@@ -1,6 +1,6 @@
 // Service worker: cache-first so the app runs fully offline after first load.
 // Bump VERSION whenever any app file or bundled content changes.
-const VERSION = 'toefl-v2.0.0';
+const VERSION = 'toefl-v2.1.0';
 const ASSETS = [
   './', 'index.html', 'app.css', 'app.js', 'db.js', 'grading.js', 'manifest.json',
   'icons/icon-192.png', 'icons/icon-512.png',
